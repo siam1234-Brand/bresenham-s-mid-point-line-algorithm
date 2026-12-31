@@ -23,7 +23,7 @@ g++ main.cpp -o line
 ./line
 ```
 
-See also the [circle version](https://github.com/siam1234-Brand/Bresenham-s-circle-algorithm_COMPUTER-GRAPHICS).
+See also the [circle version](https://github.com/siam1234-Brand/midpoint-circle-algorithm).
 
 ---
 
